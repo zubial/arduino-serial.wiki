@@ -1,4 +1,4 @@
-|AT|Description|Details|
+|Command|Description|Details|
 | :------------ | :-------------- | :------------- |
 |AT|Test Command or Disconnect Command|If the module is not connected to a remote device it will reply: “OK”. If the module has a connection then the connection will be closed. If the notification setting is active, the module will reply with “OK+LOST”|
 |AT+NAME?|Query the name|Returns the name the module broadcasts such as HMsoft.|
